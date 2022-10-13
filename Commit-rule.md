@@ -3,6 +3,7 @@
 
 * `feat`: 새로운 기능 개발
 * `fix`: 버그 수정
+* `static`: static resource 관련
 * `build`: 빌드 관련 수정
 * `chore`: 잡다구리한 내용 수정
 * `docs`: 문서 관련 수정
