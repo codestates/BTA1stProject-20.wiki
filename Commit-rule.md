@@ -4,6 +4,7 @@
 * `feat`: 새로운 기능 개발
 * `fix`: 버그 수정
 * `ui`: ui 관련 수정
+* `meta`: project meta 정보 관련(manifest.json 등)
 * `static`: static resource 관련
 * `build`: 빌드 관련 수정
 * `chore`: 잡다구리한 내용 수정
